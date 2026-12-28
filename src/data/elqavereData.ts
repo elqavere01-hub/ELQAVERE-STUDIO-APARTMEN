@@ -1,10 +1,17 @@
+import heroDusk from '../assets/images/elqavere_hero_dusk_1798461396862.jpg';
+import towerForm from '../assets/images/elqavere_tower_form_1798461398123.jpg';
+import towerSeam from '../assets/images/elqavere_tower_seam_1798461399264.jpg';
+import loggiaDusk from '../assets/images/elqavere_loggia_dusk_1798461398852.jpg';
+import livingSilence from '../assets/images/elqavere_living_silence_1798461398972.jpg';
+import penthouseTwilight from '../assets/images/elqavere_penthouse_twilight_1798461398759.jpg';
+
 export const ASSETS = {
-  heroDusk: '/src/assets/images/elqavere_hero_dusk_1798461396862.jpg',
-  towerForm: '/src/assets/images/elqavere_tower_form_1798461398123.jpg',
-  towerSeam: '/src/assets/images/elqavere_tower_seam_1798461399264.jpg',
-  loggiaDusk: '/src/assets/images/elqavere_loggia_dusk_1798461398852.jpg',
-  livingSilence: '/src/assets/images/elqavere_living_silence_1798461398972.jpg',
-  penthouseTwilight: '/src/assets/images/elqavere_penthouse_twilight_1798461398759.jpg',
+  heroDusk,
+  towerForm,
+  towerSeam,
+  loggiaDusk,
+  livingSilence,
+  penthouseTwilight,
 } as const;
 
 export interface FlythroughScene {
