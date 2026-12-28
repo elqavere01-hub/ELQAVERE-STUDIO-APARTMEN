@@ -1,0 +1,6 @@
+{
+  "name": "ELQAVERE",
+  "description": "An architectural residential showcase where pale travertine, dark bronze, and deep private loggias frame the quiet horizon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

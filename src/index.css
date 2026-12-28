@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-cream: #F3EFE6;
+  --color-cream-deep: #E8E2D5;
+  --color-obsidian: #111110;
+  --color-obsidian-deep: #0B0B0A;
+  --color-slate-twilight: #586B82;
+  --color-slate-twilight-deep: #3D4E63;
+  --color-bronze: #C9B28B;
+}
+
+@layer base {
+  html {
+    background-color: #0B0B0A;
+    color: #F5F2EB;
+    font-family: var(--font-display);
+    overflow-x: clip;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #C9B28B;
+    outline-offset: 3px;
+  }
+}
+
+.font-wide {
+  font-family: var(--font-display);
+  font-variation-settings: "wdth" 122;
+}
+
+.font-wide-heavy {
+  font-family: var(--font-display);
+  font-variation-settings: "wdth" 125;
+}
+
+.font-editorial-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.text-outline-dark {
+  color: transparent;
+  -webkit-text-stroke: 1.4px #141413;
+}
+
+.text-layered-book {
+  color: #F5F2EB;
+  text-shadow:
+    0 2px 0 rgba(201, 178, 139, 0.35),
+    0 6px 0 rgba(245, 242, 235, 0.16),
+    0 12px 0 rgba(245, 242, 235, 0.09),
+    0 18px 0 rgba(245, 242, 235, 0.04),
+    0 28px 40px rgba(0, 0, 0, 0.65);
+}
+
+.will-change-cinema {
+  will-change: transform, opacity, filter;
+}
+
+@keyframes elqavere-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-elqavere-marquee {
+  display: flex;
+  width: max-content;
+  animation: elqavere-marquee 32s linear infinite;
+}
+
+.animate-elqavere-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-elqavere-marquee {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
